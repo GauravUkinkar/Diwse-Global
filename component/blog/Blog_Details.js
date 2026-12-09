@@ -34,7 +34,7 @@ const Blog_Details = ({ data, loading }) => {
       );
 
       setCategories(response.data);
-    } catch (err) {}
+    } catch (err) { }
   };
 
   useEffect(() => {
@@ -109,8 +109,8 @@ const Blog_Details = ({ data, loading }) => {
                     .map((post, index) => (
                       <Link
                         href={`/blogdetails?slug=${encodeURIComponent(
-  post.title.split(" ").join("_")
-)}`}
+                          post.title.split(" ").join("_")
+                        )}`}
 
                         key={index}
                       >
